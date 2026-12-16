@@ -5,7 +5,7 @@ import pause from '../../../assets/pause.svg'
 const Cronometro = () =>{
     return(
         <>
-        <main className='flex flex-col justify-center m-12 rounded-2xl border-2 border-gray-300'>
+        <main className='flex flex-col justify-center mx-12 rounded-2xl border-2 border-gray-300'>
             <div className='flex flex-col m-4'>
                 <p className='flex justify-center m-4'>Tempo de atividade</p>
                 <p className='flex justify-center text-4xl m-4'>00:00:00</p>
